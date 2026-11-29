@@ -15,4 +15,4 @@ def merge_logs(existing: list[str], incoming: list[str]):
 
 state["logs"] = merge_logs(state["logs"], update["logs"]);
 
-print(state);
+print(state); # {'text': 'Hello', 'logs': ['Started', 'Text normalized']}
