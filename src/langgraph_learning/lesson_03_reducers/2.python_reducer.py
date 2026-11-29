@@ -7,6 +7,7 @@ update = {
     "logs": ["Text normalized"]
 }
 
+# Reducer function
 def merge_logs(existing: list[str], incoming: list[str]):
     """Combine existing and incoming logs."""
     return existing + incoming
