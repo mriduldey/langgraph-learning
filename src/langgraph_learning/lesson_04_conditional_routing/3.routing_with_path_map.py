@@ -37,7 +37,7 @@ ROUTES = {
 }
 
 # Define entry point
-builder.add_edge(START, "evaluate_score"); 
+builder.add_edge(START, "evaluate_score");
 
 # Select the next node dynamically based on the score using the path map
 builder.add_conditional_edges("evaluate_score", route_score, path_map=ROUTES);
