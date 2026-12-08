@@ -43,9 +43,9 @@ builder.add_edge("process_adult", END);
 
 graph = builder.compile();
 
-graph.get_graph().draw_mermaid_png(
-    output_file_path="src\\langgraph_learning\\lesson_04_conditional_routing\\4.route_directly_to_end.png"
-)
+# graph.get_graph().draw_mermaid_png(
+#     output_file_path="src\\langgraph_learning\\lesson_04_conditional_routing\\4.route_directly_to_end.png"
+# )
 
 print(graph.invoke({"age": 20}))  # Output: {'age': 20, 'eligible': True}
 print(graph.invoke({"age": 15}))  # Output: {'age': 15, 'eligible': False}
